@@ -1,5 +1,6 @@
 """Fail-closed tests for documentation output and process diagnostics."""
 import importlib.util
+import os
 from pathlib import Path
 import sys
 import tempfile
@@ -10,6 +11,14 @@ builder = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(builder)
 
 class Validation(unittest.TestCase):
+    def test_relative_executable_resolved_before_staging(self):
+        with tempfile.TemporaryDirectory(dir=Path.cwd()) as tmp:
+            path = Path(tmp) / "tool"
+            path.write_text("#!/bin/sh\nexit 0\n")
+            path.chmod(0o755)
+            relative = os.path.relpath(path)
+            self.assertEqual(builder.resolve_executable(relative), str(path.resolve()))
+
     def test_existing_directory_rejected(self):
         with tempfile.TemporaryDirectory() as tmp:
             with self.assertRaises(ValueError):

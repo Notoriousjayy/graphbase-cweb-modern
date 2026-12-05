@@ -29,3 +29,9 @@ Reviewed default commit: `9d0e72760180540ce0a8ff1ad4a9e36357de7d52`. Existing dr
 - Original GraphBase and CWEB reference URLs in provenance README. Exact upstream release byte comparison not established.
 
 No measured native performance, security exploitability, standards conformance, or sanitizer results are asserted.
+
+## First CI evidence (commit `bd54143883dd09c16363e05cd0751d2a4cea63ba`)
+
+[Native verification](https://github.com/Notoriousjayy/graphbase-cweb-modern/actions/runs/47576768015): both Linux GCC 13.3 and Clang 18.1.3 jobs succeeded. Six CTest entries passed per compiler; the original four tests and both golden files passed; bootstrap byte comparisons, all 12 demo compilation targets, and tracked-source integrity checks passed. Logs contain 65 GCC and 805 Clang lines matching `warning:`; this is a diagnostic count, not unique defects. The historical profile is not warning-free.
+
+[Strict PDF run](https://github.com/Notoriousjayy/graphbase-cweb-modern/actions/runs/47576767936): failed closed (2/49 passed, 47 failed). Root cause: executable discovery returned a relative CWEAVE path, which was invalid after changing to the isolated staging directory. No publication artifact was uploaded; diagnostics were retained. This follow-up resolves tool paths to absolute paths and adds a regression test. New CI evidence is required for the corrected revision.

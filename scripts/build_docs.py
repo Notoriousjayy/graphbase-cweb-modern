@@ -112,14 +112,18 @@ def build(root, inventory, output, cweave, pdftex):
     (output / "manifest.json").write_text(json.dumps(report, indent=2) + "\n")
     return report["passed"] == len(entries)
 
+def resolve_executable(name):
+    found = shutil.which(name)
+    return str(Path(found).resolve()) if found else None
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--cweave", required=True)
     parser.add_argument("--pdftex", default="pdftex")
     args = parser.parse_args()
-    cweave = shutil.which(args.cweave)
-    pdftex = shutil.which(args.pdftex)
+    cweave = resolve_executable(args.cweave)
+    pdftex = resolve_executable(args.pdftex)
     if not cweave or not pdftex:
         raise SystemExit("Required vendored CWEAVE and pdftex executables unavailable")
     inventory = json.loads((ROOT / "docs/document-inventory.json").read_text())
