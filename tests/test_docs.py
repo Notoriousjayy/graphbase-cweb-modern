@@ -1,0 +1,38 @@
+"""Fail-closed tests for documentation output and process diagnostics."""
+import importlib.util
+from pathlib import Path
+import sys
+import tempfile
+import unittest
+
+spec = importlib.util.spec_from_file_location("build_docs", Path(__file__).resolve().parents[1] / "scripts/build_docs.py")
+builder = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(builder)
+
+class Validation(unittest.TestCase):
+    def test_existing_directory_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(ValueError):
+                builder.build(Path(tmp), {"documents": []}, Path(tmp), "", "")
+    def test_invalid_pdf_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "file.pdf"
+            path.write_bytes(b"not a pdf")
+            with self.assertRaises(ValueError):
+                builder.validate_pdf(path)
+    def test_unsafe_path_rejected(self):
+        with self.assertRaises(ValueError):
+            builder.safe_relative("../escape")
+    def test_process_status_even_with_output(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(RuntimeError):
+                builder.run([sys.executable, "-c", "print('generated'); raise SystemExit(1)"],
+                            Path(tmp), None, Path(tmp) / "log")
+    def test_unexpected_warning(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(RuntimeError):
+                builder.run([sys.executable, "-c", "print('LaTeX Warning: example')"],
+                            Path(tmp), None, Path(tmp) / "log")
+
+if __name__ == "__main__":
+    unittest.main()

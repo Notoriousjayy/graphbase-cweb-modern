@@ -1,0 +1,42 @@
+name: Native verification
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: native-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  native:
+    name: Native (${{ matrix.cc }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        cc: [gcc, clang]
+    env:
+      CC: ${{ matrix.cc }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Verify protected sources
+        run: python3 scripts/verify_upstream.py
+      - name: Configure
+        run: |
+          "$CC" --version
+          cmake --preset dev
+      - name: Build and test
+        run: |
+          cmake --build --preset dev --parallel 2
+          ctest --preset dev
+      - name: Verify bootstrap sources
+        run: cmake --build --preset dev --target verify-bootstrap
+      - name: Build demonstration programs
+        run: cmake --build --preset dev --target demos --parallel 2
+      - name: Check for source-tree changes
+        run: git diff --exit-code

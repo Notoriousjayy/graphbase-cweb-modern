@@ -1,0 +1,300 @@
+{
+  "schema": 1,
+  "baseline": "9d0e72760180540ce0a8ff1ad4a9e36357de7d52",
+  "documents": [
+    {
+      "id": "cweb-examples/extex",
+      "source": "cweb/examples/extex.w",
+      "output": "cweb-examples/extex.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb-examples/oemacs",
+      "source": "cweb/examples/oemacs.w",
+      "output": "cweb-examples/oemacs.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb-examples/treeprint",
+      "source": "cweb/examples/treeprint.w",
+      "output": "cweb-examples/treeprint.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb-examples/wc",
+      "source": "cweb/examples/wc.w",
+      "output": "cweb-examples/wc.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb-examples/wmerge",
+      "source": "cweb/examples/wmerge.w",
+      "output": "cweb-examples/wmerge.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb-examples/wordtest",
+      "source": "cweb/examples/wordtest.w",
+      "output": "cweb-examples/wordtest.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb/common",
+      "source": "cweb/common.w",
+      "output": "cweb/common.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb/ctangle",
+      "source": "cweb/ctangle.w",
+      "output": "cweb/ctangle.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb/cweave",
+      "source": "cweb/cweave.w",
+      "output": "cweb/cweave.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb/cwebman",
+      "source": "cweb/cwebman.tex",
+      "output": "cweb/cwebman.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb/func_typedef",
+      "source": "cweb/func_typedef.w",
+      "output": "cweb/func_typedef.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb/grün",
+      "source": "cweb/grün.w",
+      "output": "cweb/grün.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb/if",
+      "source": "cweb/if.w",
+      "output": "cweb/if.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb/indentation",
+      "source": "cweb/indentation.w",
+      "output": "cweb/indentation.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb/section_depth",
+      "source": "cweb/section_depth.w",
+      "output": "cweb/section_depth.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "cweb/testthings",
+      "source": "cweb/testthings.w",
+      "output": "cweb/testthings.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_basic",
+      "source": "graphbase/gb_basic.w",
+      "output": "graphbase-library/gb_basic.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_books",
+      "source": "graphbase/gb_books.w",
+      "output": "graphbase-library/gb_books.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_dijk",
+      "source": "graphbase/gb_dijk.w",
+      "output": "graphbase-library/gb_dijk.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_econ",
+      "source": "graphbase/gb_econ.w",
+      "output": "graphbase-library/gb_econ.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_flip",
+      "source": "graphbase/gb_flip.w",
+      "output": "graphbase-library/gb_flip.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_games",
+      "source": "graphbase/gb_games.w",
+      "output": "graphbase-library/gb_games.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_gates",
+      "source": "graphbase/gb_gates.w",
+      "output": "graphbase-library/gb_gates.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_graph",
+      "source": "graphbase/gb_graph.w",
+      "output": "graphbase-library/gb_graph.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_io",
+      "source": "graphbase/gb_io.w",
+      "output": "graphbase-library/gb_io.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_lisa",
+      "source": "graphbase/gb_lisa.w",
+      "output": "graphbase-library/gb_lisa.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_miles",
+      "source": "graphbase/gb_miles.w",
+      "output": "graphbase-library/gb_miles.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_plane",
+      "source": "graphbase/gb_plane.w",
+      "output": "graphbase-library/gb_plane.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_raman",
+      "source": "graphbase/gb_raman.w",
+      "output": "graphbase-library/gb_raman.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_rand",
+      "source": "graphbase/gb_rand.w",
+      "output": "graphbase-library/gb_rand.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_roget",
+      "source": "graphbase/gb_roget.w",
+      "output": "graphbase-library/gb_roget.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_save",
+      "source": "graphbase/gb_save.w",
+      "output": "graphbase-library/gb_save.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_sort",
+      "source": "graphbase/gb_sort.w",
+      "output": "graphbase-library/gb_sort.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-library/gb_words",
+      "source": "graphbase/gb_words.w",
+      "output": "graphbase-library/gb_words.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/abstract",
+      "source": "graphbase/abstract.plaintex",
+      "output": "graphbase-programs/abstract.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/assign_lisa",
+      "source": "graphbase/assign_lisa.w",
+      "output": "graphbase-programs/assign_lisa.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/blank",
+      "source": "graphbase/blank.w",
+      "output": "graphbase-programs/blank.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/book_components",
+      "source": "graphbase/book_components.w",
+      "output": "graphbase-programs/book_components.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/econ_order",
+      "source": "graphbase/econ_order.w",
+      "output": "graphbase-programs/econ_order.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/football",
+      "source": "graphbase/football.w",
+      "output": "graphbase-programs/football.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/girth",
+      "source": "graphbase/girth.w",
+      "output": "graphbase-programs/girth.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/ladders",
+      "source": "graphbase/ladders.w",
+      "output": "graphbase-programs/ladders.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/miles_span",
+      "source": "graphbase/miles_span.w",
+      "output": "graphbase-programs/miles_span.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/multiply",
+      "source": "graphbase/multiply.w",
+      "output": "graphbase-programs/multiply.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/queen",
+      "source": "graphbase/queen.w",
+      "output": "graphbase-programs/queen.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/roget_components",
+      "source": "graphbase/roget_components.w",
+      "output": "graphbase-programs/roget_components.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/take_risc",
+      "source": "graphbase/take_risc.w",
+      "output": "graphbase-programs/take_risc.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/test_sample",
+      "source": "graphbase/test_sample.w",
+      "output": "graphbase-programs/test_sample.pdf",
+      "engine": "pdftex"
+    },
+    {
+      "id": "graphbase-programs/word_components",
+      "source": "graphbase/word_components.w",
+      "output": "graphbase-programs/word_components.pdf",
+      "engine": "pdftex"
+    }
+  ]
+}
