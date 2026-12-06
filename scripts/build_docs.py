@@ -27,14 +27,19 @@ def safe_relative(value):
         raise ValueError(f"unsafe inventory path: {value}")
     return p
 
+def reject_diagnostics(text, log_name):
+    diagnostics = [line.strip() for line in text.splitlines() if WARNING.search(line)]
+    if diagnostics:
+        raise RuntimeError(f"unexpected diagnostic; {log_name}: " + " | ".join(diagnostics))
+
 def run(command, cwd, env, log, *, check_warnings=True):
     result = subprocess.run(command, cwd=cwd, env=env, stdout=subprocess.PIPE,
                             stderr=subprocess.STDOUT, text=True, errors="replace")
     log.write_text(result.stdout, encoding="utf-8")
     if result.returncode:
         raise RuntimeError(f"{command[0]} exited {result.returncode}; {log.name}")
-    if check_warnings and WARNING.search(result.stdout):
-        raise RuntimeError(f"unexpected diagnostic; {log.name}")
+    if check_warnings:
+        reject_diagnostics(result.stdout, log.name)
 
 def build(root, inventory, output, cweave, pdftex):
     output = output.resolve()
@@ -46,6 +51,10 @@ def build(root, inventory, output, cweave, pdftex):
     for entry in entries:
         dest = safe_relative(entry["output"])
         src = safe_relative(entry["source"])
+        if "change" in entry:
+            change = safe_relative(entry["change"])
+            if not (root / change).is_file() or change.suffix != ".ch" or src.suffix != ".w":
+                raise ValueError(f"invalid documentation change file: {change}")
         if dest.suffix != ".pdf" or entry["id"] in ids or dest in paths:
             raise ValueError(f"duplicate or invalid inventory entry: {entry}")
         if not (root / src).is_file():
@@ -79,7 +88,14 @@ def build(root, inventory, output, cweave, pdftex):
                 if source.suffix == ".w":
                     cmd = [cweave, source.name]
                     change = source.with_suffix(".ch")
-                    if change.exists():
+                    if "change" in entry:
+                        if change.exists():
+                            raise ValueError("ambiguous change files: explicit and adjacent")
+                        selected = root / entry["change"]
+                        shutil.copyfile(selected, work / "documentation-overlay.ch")
+                        cmd.append("documentation-overlay.ch")
+                        record["change_sha256"] = digest(selected)
+                    elif change.exists():
                         cmd.append(change.name)
                     run(cmd, work, env, logs / f"{index:03d}-weave.log")
                     tex = source.with_suffix(".tex").name
@@ -94,8 +110,7 @@ def build(root, inventory, output, cweave, pdftex):
                 texlog = work / (source.stem + ".log")
                 if texlog.exists():
                     shutil.copyfile(texlog, logs / f"{index:03d}-tex-engine.log")
-                    if WARNING.search(texlog.read_text(errors="replace")):
-                        raise RuntimeError("unexpected final TeX diagnostic")
+                    reject_diagnostics(texlog.read_text(errors="replace"), texlog.name)
                 pdf = work / (source.stem + ".pdf")
                 validate_pdf(pdf)
                 dest.parent.mkdir(parents=True, exist_ok=True)
