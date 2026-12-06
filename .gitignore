@@ -126,3 +126,16 @@ x86/
 # --- Optional staging / packaging directories ---
 build/
 dist/
+
+# Integration layer
+/build/
+/.pytest_cache/
+__pycache__/
+*.pyc
+# Local secrets and editor artifacts
+.env
+.env.*
+!.env.example
+*.swp
+.DS_Store
+

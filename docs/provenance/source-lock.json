@@ -1,0 +1,819 @@
+{
+  "baseline": "9d0e72760180540ce0a8ff1ad4a9e36357de7d52",
+  "algorithm": "git-blob-sha1",
+  "scope": "Existing tracked upstream/component files, excluding build-pdf directories and generated index/section/contents files. Local baseline is not proof of byte identity with upstream release.",
+  "sources": [
+    {
+      "path": "cweb/.gitattributes",
+      "blob": "32d276d28d61e0726b82ef3f2d03cd4617fe4ed5"
+    },
+    {
+      "path": "cweb/Makefile",
+      "blob": "794910044b1773f20b6b6d032eadf0858cd1f4ad"
+    },
+    {
+      "path": "cweb/README",
+      "blob": "086f6af30831ea36fcbdbbc4b9aee854b862f9cc"
+    },
+    {
+      "path": "cweb/README.md",
+      "blob": "797ba27411be67e4256cba929a97bdaa58a96272"
+    },
+    {
+      "path": "cweb/c++lib.w",
+      "blob": "15e59cc8851834813a08f40b5e2305251a451f3f"
+    },
+    {
+      "path": "cweb/comm-amiga.ch",
+      "blob": "fecfc9460cac9b4a8a209489c8316aad81769bd7"
+    },
+    {
+      "path": "cweb/comm-bs.ch",
+      "blob": "1159a9e9abe58252fc712c99691eab59e25e56d8"
+    },
+    {
+      "path": "cweb/comm-mac.ch",
+      "blob": "addcb081c975cd762eed7ed6cea3d0a3d230b993"
+    },
+    {
+      "path": "cweb/comm-man.ch",
+      "blob": "f2cdcf52e45121ec1c4c6b03353af5ea970d1d7e"
+    },
+    {
+      "path": "cweb/comm-os2.ch",
+      "blob": "d8188633512974d7c3626f893522e12d7a9f9f7c"
+    },
+    {
+      "path": "cweb/comm-pc.ch",
+      "blob": "883da1303c6a04e5975d562d56c85791ce748292"
+    },
+    {
+      "path": "cweb/comm-ql.ch",
+      "blob": "c9e16663cf7567ade102d85393a6378d0913d2a8"
+    },
+    {
+      "path": "cweb/comm-vms.ch",
+      "blob": "fe72d604fdb5f951ddea3921f0be9723a04108b7"
+    },
+    {
+      "path": "cweb/comm-w32.ch",
+      "blob": "088a0ac9d0bccd61a5a1534b07b1c0f238dcfee3"
+    },
+    {
+      "path": "cweb/common.c",
+      "blob": "a55bdb3ad43e1ce58aa9e9af0ab7ecff832175d4"
+    },
+    {
+      "path": "cweb/common.h",
+      "blob": "8640280d4983e7516abfdc12033a9a7bb1194e24"
+    },
+    {
+      "path": "cweb/common.w",
+      "blob": "ecbf6f235a55c6c70eb8b8e1719dfbb92df74051"
+    },
+    {
+      "path": "cweb/ctang-bs.ch",
+      "blob": "19d87921a8bc97dd0f39527664dad0ff4ff72eaf"
+    },
+    {
+      "path": "cweb/ctang-man.ch",
+      "blob": "69bc686b724f392e3da417dc6b1c0ee40b52bb92"
+    },
+    {
+      "path": "cweb/ctang-pc.ch",
+      "blob": "8761c38abfc99513c0f04174e0e3e0c2548c9d2e"
+    },
+    {
+      "path": "cweb/ctang-ql.ch",
+      "blob": "86a70629a69868b76fede06aafbb82d0b8348853"
+    },
+    {
+      "path": "cweb/ctang-vms.ch",
+      "blob": "3f54824d4869636c7989f9c57c76ef7adc3484e4"
+    },
+    {
+      "path": "cweb/ctang-w32.ch",
+      "blob": "d5f09e33ddfb324713900d91c5aa417aaef640a4"
+    },
+    {
+      "path": "cweb/ctangle.c",
+      "blob": "21a385884319c5fcbeb9c05b11535d47eb3ffdf0"
+    },
+    {
+      "path": "cweb/ctangle.w",
+      "blob": "9ba0b2e23ed31d1b5e9f890c8335026b6eb8bf96"
+    },
+    {
+      "path": "cweb/cweav-bs.ch",
+      "blob": "e8f857c2668752f9603bf316b166131a1f4cea92"
+    },
+    {
+      "path": "cweb/cweav-man.ch",
+      "blob": "6cfcc8fe2d229789016497d4e96652e5b3ca4d0a"
+    },
+    {
+      "path": "cweb/cweav-pc.ch",
+      "blob": "75c3f1d1b70f3299ad4a447a254fbb0f0068a5b7"
+    },
+    {
+      "path": "cweb/cweav-ql.ch",
+      "blob": "8e8446b51f078e04f3fee93d5dec1d5b2de031ec"
+    },
+    {
+      "path": "cweb/cweav-vms.ch",
+      "blob": "18ac4366f9640652a479853eb263cfea4a660149"
+    },
+    {
+      "path": "cweb/cweav-w32.ch",
+      "blob": "9e0f69190ac9b2694c76d03d5d972fd29e9ff90f"
+    },
+    {
+      "path": "cweb/cweave.w",
+      "blob": "e3d63f69105f087c05726dc48cd362bb5a1973bd"
+    },
+    {
+      "path": "cweb/cweb.1",
+      "blob": "70ed7ad03053040127ba715822fc9251bf62d37d"
+    },
+    {
+      "path": "cweb/cweb.el",
+      "blob": "c243f35b2e44900466acf371bea28d9c8ae0f0e8"
+    },
+    {
+      "path": "cweb/cwebacromac.tex",
+      "blob": "6ec27777fddb833e19d5d54de44cccb7cd18bc3f"
+    },
+    {
+      "path": "cweb/cwebmac.tex",
+      "blob": "c8e8a564d9174046d5fde19883fe23c478aadc7c"
+    },
+    {
+      "path": "cweb/cwebman.tex",
+      "blob": "7b8bc40b857b3a341908bad53b3ef03c3fa828dd"
+    },
+    {
+      "path": "cweb/examples/Makefile",
+      "blob": "c029d805c0f33485f043eacd7147136b8abc24cf"
+    },
+    {
+      "path": "cweb/examples/README",
+      "blob": "ca21cf075c8823f697936ad8f82b7320fc4ae316"
+    },
+    {
+      "path": "cweb/examples/extex.ch",
+      "blob": "1b3f0cebd117a7b7d7d661e8c9c99a272f79e550"
+    },
+    {
+      "path": "cweb/examples/extex.tex",
+      "blob": "0214ec74c1f7333855eb32beb2c27b875122bb43"
+    },
+    {
+      "path": "cweb/examples/extex.w",
+      "blob": "b060d7431a69197451661f040d8af9671d2defd2"
+    },
+    {
+      "path": "cweb/examples/kspell.el",
+      "blob": "1825021280bc1afef7e42e1464fc3acf67640de5"
+    },
+    {
+      "path": "cweb/examples/oemacs.el",
+      "blob": "1f16c51e7864bf6fb6657e305269a2f09e6f9e78"
+    },
+    {
+      "path": "cweb/examples/oemacs.tex",
+      "blob": "6dbcd46ee7988c7ef6ca77111710588275eea150"
+    },
+    {
+      "path": "cweb/examples/oemacs.w",
+      "blob": "5810b0e7b26081fd18d44370e356de53571aed80"
+    },
+    {
+      "path": "cweb/examples/treeprint.tex",
+      "blob": "6080e127c85fd7d95176106ebc1226383161f78d"
+    },
+    {
+      "path": "cweb/examples/treeprint.w",
+      "blob": "d428e26e5eeac8bc58c8df0659898c679e950b63"
+    },
+    {
+      "path": "cweb/examples/wc-dos.ch",
+      "blob": "b3da3fd3bb82f68576603ac72cafb5803344a03d"
+    },
+    {
+      "path": "cweb/examples/wc.tex",
+      "blob": "271463319fb4e889eb88454991b30679a02fd2e9"
+    },
+    {
+      "path": "cweb/examples/wc.w",
+      "blob": "522cfc65739cd34026b549e39cc329ad084fc8bb"
+    },
+    {
+      "path": "cweb/examples/wmer-os2.ch",
+      "blob": "ad40dc496f91f03ad70aab17a20b88dabb66fbd5"
+    },
+    {
+      "path": "cweb/examples/wmerg-pc.ch",
+      "blob": "912f46b708647b2004774cfe362fdd0473860d16"
+    },
+    {
+      "path": "cweb/examples/wmerge.tex",
+      "blob": "7a535addca0c28878daa155d15d9440a35aee04b"
+    },
+    {
+      "path": "cweb/examples/wmerge.w",
+      "blob": "616172d042f66dd2b6e8738811ff417421e5e1fa"
+    },
+    {
+      "path": "cweb/examples/wordtest.tex",
+      "blob": "0d1dd3b21dd0cf84c2f3537d90830b35cc80a86d"
+    },
+    {
+      "path": "cweb/examples/wordtest.w",
+      "blob": "000166815d99d0d91e217ecf44435c1ae89929e6"
+    },
+    {
+      "path": "cweb/examples/xlib_types.w",
+      "blob": "c454c6f2eda53369886fa242c064d33bd24fcccd"
+    },
+    {
+      "path": "cweb/examples/xview_types.w",
+      "blob": "168551e884a1db3a5e9f1f635b97e0a15f9b3503"
+    },
+    {
+      "path": "cweb/func_typedef.tex",
+      "blob": "527ec422c013cafd6e2022feb05c8a1ae7f1b4ff"
+    },
+    {
+      "path": "cweb/func_typedef.w",
+      "blob": "bdb23a745db94c99a7b4f58198d5ba1f051ce411"
+    },
+    {
+      "path": "cweb/grün.tex",
+      "blob": "445285d955c63b099df4dcc7324a212af40eeda5"
+    },
+    {
+      "path": "cweb/grün.w",
+      "blob": "e66f8da79401459e86dc0442d323feea68d676a0"
+    },
+    {
+      "path": "cweb/if.tex",
+      "blob": "bd0e87a5b2fd25a7a63a3037eb4d7653dbe854d6"
+    },
+    {
+      "path": "cweb/if.w",
+      "blob": "d355b8ba2cfbbae997e474e68f1588b77b80a4f0"
+    },
+    {
+      "path": "cweb/indentation.tex",
+      "blob": "b1d24472e596a5ecc69d19168a3709cd2e165de4"
+    },
+    {
+      "path": "cweb/indentation.w",
+      "blob": "c07e4e7e7075a499a4fb1e20df84ed40f8223a69"
+    },
+    {
+      "path": "cweb/iso_types.w",
+      "blob": "c88e76b7f9eb5b1be4568b17a89f7e52c703d087"
+    },
+    {
+      "path": "cweb/makefile.bs",
+      "blob": "5e970128049ded13b63493d9557e15d3886138b2"
+    },
+    {
+      "path": "cweb/my-changes.md",
+      "blob": "f38f14efaab4dd4a9cf91697bbfce273eecd9954"
+    },
+    {
+      "path": "cweb/out_buf-overflow.w",
+      "blob": "db36984c3bf03cd35eea3862c09abda22b06b786"
+    },
+    {
+      "path": "cweb/prod.w",
+      "blob": "e547e1b8d690be46b97af71ee9ca364d69609da0"
+    },
+    {
+      "path": "cweb/readme.ql",
+      "blob": "907d4c3192b4ebd8a3840a3a16e1847fcfa25b9b"
+    },
+    {
+      "path": "cweb/section_depth.tex",
+      "blob": "4b0986c821c79bcab86b8f3045831e77eae065d4"
+    },
+    {
+      "path": "cweb/section_depth.w",
+      "blob": "09715770a327b141fd005761d6a72791e6339a9a"
+    },
+    {
+      "path": "cweb/testthings.tex",
+      "blob": "90f3eb01135a9666a0b0aa6834a1d939c5ac043a"
+    },
+    {
+      "path": "cweb/testthings.w",
+      "blob": "beb77b65e7fb40eb0d314475d33de23ecee7c4a7"
+    },
+    {
+      "path": "graphbase/+The+Stanford+GraphBase+",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "graphbase/.gitattributes",
+      "blob": "d7ffd68c10cd3ea3ec99a3c6d3f55ea59faff1c5"
+    },
+    {
+      "path": "graphbase/AMIGA/README.AMIGA",
+      "blob": "59198c1cea8a8acb12526597f4b5f2e0d6142713"
+    },
+    {
+      "path": "graphbase/AMIGA/SMakefile",
+      "blob": "b9423c629a1464478d7f7b7d7b1f7059ad75ef4a"
+    },
+    {
+      "path": "graphbase/ANSI/README",
+      "blob": "b48dd94638809ceb39ad66c6c7a6555194620f9a"
+    },
+    {
+      "path": "graphbase/ANSI/gb_basic.ch",
+      "blob": "f8ef40a00742d809a072787910d7248799c9c497"
+    },
+    {
+      "path": "graphbase/ANSI/gb_dijk.ch",
+      "blob": "6cfde62654c0d7565d83d775da7776f81cbbf9d7"
+    },
+    {
+      "path": "graphbase/ANSI/gb_econ.ch",
+      "blob": "0e335c06635b50f327f43265d4bf185e56a7e16a"
+    },
+    {
+      "path": "graphbase/ANSI/gb_graph.ch",
+      "blob": "9646448a88272c45e856ade9673f62aa78d2ab13"
+    },
+    {
+      "path": "graphbase/ANSI/gb_roget.ch",
+      "blob": "5ebec99ac62b84380d71131dfbf937736e3671e0"
+    },
+    {
+      "path": "graphbase/ANSI/gb_save.ch",
+      "blob": "a356a4ba665b4db967f636bf1eb069b9b0cec974"
+    },
+    {
+      "path": "graphbase/ANSI/gb_sort.ch",
+      "blob": "58b4b01f2a0967dc2872ff5bc744f23c3f4a407e"
+    },
+    {
+      "path": "graphbase/ANSI/ladders.ch",
+      "blob": "934f27e0d200b2306b6d6c8881afabb01e23d1e6"
+    },
+    {
+      "path": "graphbase/ANSI/multiply.ch",
+      "blob": "ff9f45307bab2a8e108a8dcd7a17f3e87e7b4cb2"
+    },
+    {
+      "path": "graphbase/ANSI/roget_components.ch",
+      "blob": "97b454ec8098a9251c60f1029f20632902658cec"
+    },
+    {
+      "path": "graphbase/ERRATA",
+      "blob": "e2c42e76736255ee109cd69e9631157f5adadb10"
+    },
+    {
+      "path": "graphbase/MSVC/README.MSVC",
+      "blob": "6d50a3ad5f0b2a9353d8835ae65f7c9a6a948d32"
+    },
+    {
+      "path": "graphbase/MSVC/assign_lisa.dsp",
+      "blob": "70fde11e3695a31558825825680a962c4f709ff7"
+    },
+    {
+      "path": "graphbase/MSVC/book_components.dsp",
+      "blob": "18ba36344e902c7ec67fee8ea4590d7da7ff8965"
+    },
+    {
+      "path": "graphbase/MSVC/econ_order.dsp",
+      "blob": "b6231fcbe7972805c93a0b63e5705b4178294839"
+    },
+    {
+      "path": "graphbase/MSVC/examples.dsp",
+      "blob": "0c99de32659fe47c6f2d490619212736f40057d8"
+    },
+    {
+      "path": "graphbase/MSVC/football.dsp",
+      "blob": "c24a89080ed7e4b9c6e7fa9bd4dcf8b31c2db097"
+    },
+    {
+      "path": "graphbase/MSVC/girth.dsp",
+      "blob": "611a8de67865273a6a6effae264f91f9e7427d65"
+    },
+    {
+      "path": "graphbase/MSVC/ladders.dsp",
+      "blob": "24c49c96413e98814d0faad87e2261bd241743fe"
+    },
+    {
+      "path": "graphbase/MSVC/libgb.dsp",
+      "blob": "57f76f7dfa21c3b5a99d6fa4d628a33f89cba4f9"
+    },
+    {
+      "path": "graphbase/MSVC/miles_span.dsp",
+      "blob": "3b054d000f6517361f709bc1bbf77060805d44b8"
+    },
+    {
+      "path": "graphbase/MSVC/multiply.dsp",
+      "blob": "85776a445d42c2d7e668512d94fb438fc15f98dd"
+    },
+    {
+      "path": "graphbase/MSVC/queen.dsp",
+      "blob": "199967a38dda26ff7b8ac71f4d94f812e7c851fe"
+    },
+    {
+      "path": "graphbase/MSVC/roget_components.dsp",
+      "blob": "4bee6ea85cc0938917ad7c4666e10606531f95df"
+    },
+    {
+      "path": "graphbase/MSVC/sgb.dsw",
+      "blob": "86714bcae4286846e7365ffecaac30feb1f5544e"
+    },
+    {
+      "path": "graphbase/MSVC/take_risc.dsp",
+      "blob": "4333bda105e9109445ac6cba16b8434cb2b20e5c"
+    },
+    {
+      "path": "graphbase/MSVC/test_flip.dsp",
+      "blob": "00eac5c8ebfed128d756304dc78f24a1072eea0f"
+    },
+    {
+      "path": "graphbase/MSVC/test_graph.dsp",
+      "blob": "6ec41125a355ba257a73089d1ac401b50d9b4f19"
+    },
+    {
+      "path": "graphbase/MSVC/test_io.dsp",
+      "blob": "772efa67da6e3edfa8e6cbae5358df02363d7e64"
+    },
+    {
+      "path": "graphbase/MSVC/test_sample.dsp",
+      "blob": "557d9080d7368f190c66ec62d2277cfa488786d5"
+    },
+    {
+      "path": "graphbase/MSVC/tests.dsp",
+      "blob": "64205bcfa0e2abfcfc487cdf915a93fa8a7f4164"
+    },
+    {
+      "path": "graphbase/MSVC/word_components.dsp",
+      "blob": "4363a753964785f5cc2c039c45a0be4dfe671659"
+    },
+    {
+      "path": "graphbase/Makefile",
+      "blob": "19349bbf80c642763e208e04ab0177886698bb99"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/README.PROTOTYPES",
+      "blob": "3f871b47dbd782c707adbffad0160bc3d6d373b0"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/SMakefile",
+      "blob": "23ef81149ab61af2bb6912f2b4d0070e2f940130"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/assign_lisa.ch",
+      "blob": "73a80e69d84880c75fc3e247964a9067e9ab8bc2"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/book_components.ch",
+      "blob": "6c845fc9333add7c8acf9a6f8978a8049d794d96"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/econ_order.ch",
+      "blob": "2a32e0dd00ccec76c3913be76a129b803f04f382"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/football.ch",
+      "blob": "e7a6de6395b96ce82b8ce64c4894be696e4967e5"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_basic.ch",
+      "blob": "dfa44741195ed80b7fca914ec8a18383e2ba2b18"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_books.ch",
+      "blob": "b705edb4315e7dd11e3c703f044c6834a1421a87"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_dijk.ch",
+      "blob": "41007b7014c194d471aa2f9521f9e10e2739769f"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_econ.ch",
+      "blob": "413b67e51e7fbca7e62ae54c6ce5815151e770eb"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_flip.ch",
+      "blob": "d19c33b20d2629df1a618a9d6e0edda4c5f9f4fe"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_games.ch",
+      "blob": "ceb6df2be6ad35eee435a6e1070fba167109a126"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_gates.ch",
+      "blob": "bf12c8020968e3a20145786f493e5979f419303f"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_graph.ch",
+      "blob": "de5bf950dd42d8625908df30d1dd9a29acafe947"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_io.ch",
+      "blob": "02b5d5334b8b86a82e41e14a73e6964f4f38d10a"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_lisa.ch",
+      "blob": "eda0b3759bc001ba54d66ca37109460f533c433c"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_miles.ch",
+      "blob": "9b9eb0bc78b274de656a8b35971323afedee5e3d"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_plane.ch",
+      "blob": "9dde9711bdff54730499efbf4493bb5a413c5edf"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_raman.ch",
+      "blob": "c9a0b2176a0c6bb4cec30c1e022c5430949142c8"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_rand.ch",
+      "blob": "ba6e8f6e1c5c840bfb9caf0ccfb35afb94ae2b76"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_roget.ch",
+      "blob": "0342920e094e1e52da9049039cf6c846cc6d0db1"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_save.ch",
+      "blob": "8b4d9d07784ed48c79c3f1d3d27dd590b5f73bb9"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_sort.ch",
+      "blob": "23782599a054b1f7998671ec3f17825ec9b630ee"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/gb_words.ch",
+      "blob": "bcb4b107fb934b6a3db42e6046310b0e97a03adf"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/girth.ch",
+      "blob": "94038d439d707085fe88f1c716974cd8209d266b"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/ladders.ch",
+      "blob": "e493a44834280ea227494cb76d645127e5767251"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/miles_span.ch",
+      "blob": "68edf24892c1d82d992a264bbf94b05eb6961ccc"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/multiply.ch",
+      "blob": "488a739b24472e92c116bb9525e54601979eb474"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/queen.ch",
+      "blob": "1c3ea52f601cba2bd21e9f5d9558a8cdb7b8738b"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/roget_components.ch",
+      "blob": "e52f8ada1816842e6d7773880670a9ea9d627105"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/take_risc.ch",
+      "blob": "eebfdcd0e286dde74408db9ab87255518905d678"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/test_sample.ch",
+      "blob": "becb6ada1e171b8b4a09f1144f2e0229fb08519a"
+    },
+    {
+      "path": "graphbase/PROTOTYPES/word_components.ch",
+      "blob": "fa625d551f567009c4a822acf8bc20568bf8b0aa"
+    },
+    {
+      "path": "graphbase/README",
+      "blob": "a3bca6edc02940abfdf12ba38c458a92479009bc"
+    },
+    {
+      "path": "graphbase/README.md",
+      "blob": "e5a22ec7e04fded35097a99e917118bf59e82228"
+    },
+    {
+      "path": "graphbase/abstract.plaintex",
+      "blob": "a826fe1cf55225017030136a8bc29bf0fa42fafa"
+    },
+    {
+      "path": "graphbase/anna.dat",
+      "blob": "964bca84a802178508b56ca4de27867730c1d84b"
+    },
+    {
+      "path": "graphbase/assign_lisa.w",
+      "blob": "8b79ab414c0fb502118e449de03b9ff4da6e6263"
+    },
+    {
+      "path": "graphbase/blank.w",
+      "blob": "8b21c3d8d09648e7a8681b5a915b3cff04090e48"
+    },
+    {
+      "path": "graphbase/boilerplate.w",
+      "blob": "3292cc913a7b4ef785b247cf5114a81398aa21b5"
+    },
+    {
+      "path": "graphbase/book_components.w",
+      "blob": "a237e5afc46c1f90e19113cbf5e47913092e3154"
+    },
+    {
+      "path": "graphbase/cities.texmap",
+      "blob": "0e9e6693b9167af88e6a78d477cf4b1fc49063f5"
+    },
+    {
+      "path": "graphbase/david.dat",
+      "blob": "ac1439015f54ea43554245a33cdc7df45e4281b2"
+    },
+    {
+      "path": "graphbase/econ.dat",
+      "blob": "8d8dcfcc0a5362d0c89fea75bc8471d3eacd11ce"
+    },
+    {
+      "path": "graphbase/econ_order.w",
+      "blob": "f104632cefdecf52812762b2aff206148008ff9a"
+    },
+    {
+      "path": "graphbase/football.w",
+      "blob": "7a2bb7cb3b56cbdef9a4f7ee6b7614df38953820"
+    },
+    {
+      "path": "graphbase/games.dat",
+      "blob": "bb78753c4038d657e199526d74ecbd262e95cfbe"
+    },
+    {
+      "path": "graphbase/gb_basic.w",
+      "blob": "02fcda3956ace505fa02a5a2e85d1df8793a8920"
+    },
+    {
+      "path": "graphbase/gb_books.w",
+      "blob": "19f8152665b58b1c6330bfb54897595f663b8462"
+    },
+    {
+      "path": "graphbase/gb_dijk.w",
+      "blob": "1e40b0366a7fd04949e102af8ff258f7625a1416"
+    },
+    {
+      "path": "graphbase/gb_econ.w",
+      "blob": "f073d6f3810b58d947835b9f78059c7151e645f5"
+    },
+    {
+      "path": "graphbase/gb_flip.w",
+      "blob": "83c938180fb60e3fbcdbf71220d114ceaeeba4c3"
+    },
+    {
+      "path": "graphbase/gb_games.w",
+      "blob": "a96fa5b88fb96266270f58de3658af86eef7fe85"
+    },
+    {
+      "path": "graphbase/gb_gates.w",
+      "blob": "ee25151a4e2d168359e128c5af26088291776cdb"
+    },
+    {
+      "path": "graphbase/gb_graph-bigalloc.ch",
+      "blob": "08c384520509d3dcf0f43a27fac6e2cc7f84c847"
+    },
+    {
+      "path": "graphbase/gb_graph.w",
+      "blob": "9c51fbec3463591560e0f00c91b8c0d06b98aed9"
+    },
+    {
+      "path": "graphbase/gb_io.w",
+      "blob": "6beb3ddf33d64f554feda0fa1d41b8cd5ee3aea8"
+    },
+    {
+      "path": "graphbase/gb_lisa.w",
+      "blob": "82e82c041e8f4f01e6359d1820c84bb48650e90c"
+    },
+    {
+      "path": "graphbase/gb_miles.w",
+      "blob": "4f53ebcd1e3bde09cbe76660b0a7e482bb018088"
+    },
+    {
+      "path": "graphbase/gb_plane.w",
+      "blob": "6778abc65d2dff63376f4ade96a4eb858d011854"
+    },
+    {
+      "path": "graphbase/gb_raman.w",
+      "blob": "a2b5db035d6fbbdd478b9a88cc413462ee5f0ff1"
+    },
+    {
+      "path": "graphbase/gb_rand.w",
+      "blob": "a02dcca3a7db246d31c07412179bfe8c59103f68"
+    },
+    {
+      "path": "graphbase/gb_roget.w",
+      "blob": "5f667a6f2e7dd4580be7fe70d2baefa8761994b5"
+    },
+    {
+      "path": "graphbase/gb_save.w",
+      "blob": "fe13b99eee1f38c78b838841f28411844c0fe2c2"
+    },
+    {
+      "path": "graphbase/gb_sort.w",
+      "blob": "14d0a8a1ed55b2b86d40b7d561ce802c0d43f50f"
+    },
+    {
+      "path": "graphbase/gb_types.w",
+      "blob": "7b533f348cae888168242b648c04d1255e3c1f8c"
+    },
+    {
+      "path": "graphbase/gb_words.w",
+      "blob": "94a049ac03092b88fab32a1d704997dd6d97e1fe"
+    },
+    {
+      "path": "graphbase/girth.w",
+      "blob": "8a0263ff191bcd7da701f07107261b258d478f9e"
+    },
+    {
+      "path": "graphbase/homer.dat",
+      "blob": "6e11dec2a1ed7d456dce436e16a158e470fa0cfe"
+    },
+    {
+      "path": "graphbase/huck.dat",
+      "blob": "b6aa12d3eb21f7f9f00affab2795eaa9adc871a3"
+    },
+    {
+      "path": "graphbase/jean.dat",
+      "blob": "f22f6eb028f2df260560889e1d20e42f2c90af86"
+    },
+    {
+      "path": "graphbase/ladders.w",
+      "blob": "df35f93fc55263f954bf935ebb3c39988d37ac0d"
+    },
+    {
+      "path": "graphbase/lisa.dat",
+      "blob": "3ff66b7e593418c5842eaa832ddd77bafb174ae0"
+    },
+    {
+      "path": "graphbase/miles.dat",
+      "blob": "15738d33617b3a0ba526818c9253671ee3e4e3d2"
+    },
+    {
+      "path": "graphbase/miles_span.w",
+      "blob": "6a5f9b7f4df25a5ab80a9b1441593d8e2aa86472"
+    },
+    {
+      "path": "graphbase/multiply.w",
+      "blob": "6f77364c1b4d341b441c3002e6f894233ff112cf"
+    },
+    {
+      "path": "graphbase/queen.w",
+      "blob": "6d9d09bf96651af9f861b69afc1ed7b6978fa59d"
+    },
+    {
+      "path": "graphbase/queen_wrap.ch",
+      "blob": "45c19c132b4ddc348cb7e8cf57c01da80d23bb44"
+    },
+    {
+      "path": "graphbase/roget.dat",
+      "blob": "85d5a14ad4b270515c0dd9f6412af853e45c211b"
+    },
+    {
+      "path": "graphbase/roget_components.w",
+      "blob": "72ea549e51a83ef5a1e40efc144f4b1aad055511"
+    },
+    {
+      "path": "graphbase/sample.correct",
+      "blob": "f0c5c85a6c995b809c2b68bf2da7ecba3528b16a"
+    },
+    {
+      "path": "graphbase/take_risc.w",
+      "blob": "7970dbf0c6bd75cc7c71afb08cc6030ee8a5d383"
+    },
+    {
+      "path": "graphbase/test.correct",
+      "blob": "b212b2dd0057734d1c653046d98108f1a8c9ae24"
+    },
+    {
+      "path": "graphbase/test.dat",
+      "blob": "e8225930e3e7bc3cf7c32d70f98d8357ee8c6a31"
+    },
+    {
+      "path": "graphbase/test_sample.w",
+      "blob": "e6ac3e9c66a7ab38bcd3ade34e732343b51837a3"
+    },
+    {
+      "path": "graphbase/word_components.w",
+      "blob": "54d9302c5e1c496967537a0dbc552af49d14fa1a"
+    },
+    {
+      "path": "graphbase/word_giant.ch",
+      "blob": "ece198d8db4f52f2d8faaef595a8cfe74edb2d23"
+    },
+    {
+      "path": "graphbase/words.dat",
+      "blob": "8bd70a6af0f12f15be8b8e02e02cb4939d4b0b31"
+    }
+  ]
+}

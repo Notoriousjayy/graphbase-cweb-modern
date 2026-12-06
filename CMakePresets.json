@@ -1,0 +1,64 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "dev",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/dev",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "SGB_PROFILE": "historical"
+      }
+    },
+    {
+      "name": "historical",
+      "inherits": "dev",
+      "binaryDir": "${sourceDir}/build/historical"
+    },
+    {
+      "name": "prototypes-experimental",
+      "inherits": "dev",
+      "binaryDir": "${sourceDir}/build/prototypes",
+      "cacheVariables": {
+        "SGB_PROFILE": "prototypes"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "dev",
+      "configurePreset": "dev"
+    },
+    {
+      "name": "historical",
+      "configurePreset": "historical"
+    },
+    {
+      "name": "prototypes-experimental",
+      "configurePreset": "prototypes-experimental"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "dev",
+      "configurePreset": "dev",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "historical",
+      "configurePreset": "historical",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "prototypes-experimental",
+      "configurePreset": "prototypes-experimental",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}
