@@ -12,7 +12,8 @@
       "id": "cweb-examples/oemacs",
       "source": "cweb/examples/oemacs.w",
       "output": "cweb-examples/oemacs.pdf",
-      "engine": "pdftex"
+      "engine": "pdftex",
+      "change": "patches/documentation/cweb-examples/oemacs.ch"
     },
     {
       "id": "cweb-examples/treeprint",
@@ -66,7 +67,8 @@
       "id": "cweb/func_typedef",
       "source": "cweb/func_typedef.w",
       "output": "cweb/func_typedef.pdf",
-      "engine": "pdftex"
+      "engine": "pdftex",
+      "change": "patches/documentation/cweb/func_typedef.ch"
     },
     {
       "id": "cweb/grün",
@@ -102,7 +104,8 @@
       "id": "graphbase-library/gb_basic",
       "source": "graphbase/gb_basic.w",
       "output": "graphbase-library/gb_basic.pdf",
-      "engine": "pdftex"
+      "engine": "pdftex",
+      "change": "patches/documentation/graphbase-library/gb_basic.ch"
     },
     {
       "id": "graphbase-library/gb_books",
@@ -156,13 +159,15 @@
       "id": "graphbase-library/gb_lisa",
       "source": "graphbase/gb_lisa.w",
       "output": "graphbase-library/gb_lisa.pdf",
-      "engine": "pdftex"
+      "engine": "pdftex",
+      "change": "patches/documentation/graphbase-library/gb_lisa.ch"
     },
     {
       "id": "graphbase-library/gb_miles",
       "source": "graphbase/gb_miles.w",
       "output": "graphbase-library/gb_miles.pdf",
-      "engine": "pdftex"
+      "engine": "pdftex",
+      "change": "patches/documentation/graphbase-library/gb_miles.ch"
     },
     {
       "id": "graphbase-library/gb_plane",

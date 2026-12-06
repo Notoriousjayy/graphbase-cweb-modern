@@ -37,6 +37,19 @@ class Validation(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 builder.run([sys.executable, "-c", "print('generated'); raise SystemExit(1)"],
                             Path(tmp), None, Path(tmp) / "log")
+    def test_missing_overlay_fails_before_build(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "a.w").write_text("@* A.")
+            inventory = {"documents": [{"id": "a", "source": "a.w", "output": "a.pdf", "change": "missing.ch"}]}
+            with self.assertRaisesRegex(ValueError, "invalid documentation change file"):
+                builder.build(root, inventory, root / "output", "", "")
+            self.assertFalse((root / "output").exists())
+
+    def test_diagnostics_include_exact_message(self):
+        with self.assertRaisesRegex(RuntimeError, "too wide"):
+            builder.reject_diagnostics("Overfull \\hbox (9pt too wide)", "tex.log")
+
     def test_unexpected_warning(self):
         with tempfile.TemporaryDirectory() as tmp:
             with self.assertRaises(RuntimeError):
